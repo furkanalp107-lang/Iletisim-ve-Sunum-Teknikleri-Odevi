@@ -1,61 +1,71 @@
-İletişim ve Sunum Teknikleri Ödevi
+# İLETİŞİM VE SUNUM TEKNİKLERİ ÖDEVİ
 
-Bu proje, İletişim ve Sunum Teknikleri dersi kapsamında hazırlanmış bir ödev çalışmasıdır. Projede C programlama dili kullanılarak basit bir konsol uygulaması geliştirilmiştir.
+## PROJE HAKKINDA
 
-Program çalıştırıldığında kullanıcıya bir karşılama mesajı gösterilir. Bu mesaj, dersin başlangıcında yapılan bir sunumun giriş bölümünü temsil etmektedir.
+Bu proje, İletişim ve Sunum Teknikleri dersi kapsamında hazırlanmış bir ödev çalışmasıdır. 
+Projede C programlama dili kullanılarak basit bir konsol uygulaması geliştirilmiştir.
 
-Projenin Amacı
+Program çalıştırıldığında kullanıcıya bir karşılama mesajı gösterilir. 
+Bu mesaj ders başlangıcında yapılan bir sunumun giriş bölümünü temsil etmektedir.
+
+---
+
+## PROJENİN AMACI
 
 Bu projenin amacı:
 
-C programlama dilini kullanarak basit bir program yazmak
+- C programlama dilini kullanarak basit bir program yazmak
+- Konsol ekranına çıktı verme işlemini öğrenmek
+- Programlama pratiği yapmak
+- İletişim ve Sunum Teknikleri dersine yönelik örnek bir çalışma hazırlamak
 
-Konsol ekranına çıktı verme işlemini öğrenmek
+---
 
-Programlama pratiği yapmak
-
-İletişim ve Sunum Teknikleri dersine yönelik örnek bir çalışma hazırlamak
-
-Programın Çalışma Mantığı
+## PROGRAMIN ÇALIŞMA MANTIĞI
 
 Program çalıştırıldığında ekrana aşağıdaki mesaj yazdırılır:
 
 iletişim ve sunum teknikleri dersine hepiniz hoşgeldiniz
 
-Bu mesaj printf fonksiyonu kullanılarak ekrana yazdırılmaktadır.
+Bu mesaj printf() fonksiyonu kullanılarak ekrana yazdırılmaktadır.
 
-Programda ayrıca Türkçe karakterlerin doğru görüntülenebilmesi için SetConsoleOutputCP(65001) fonksiyonu kullanılmıştır.
+Programda ayrıca Türkçe karakterlerin doğru görüntülenebilmesi için
+SetConsoleOutputCP(65001) fonksiyonu kullanılmıştır.
 
-Kullanılan Teknolojiler
+---
+
+## KULLANILAN TEKNOLOJİLER
 
 Bu projede aşağıdaki teknolojiler kullanılmıştır:
 
-C Programlama Dili
+- C Programlama Dili
+- stdio.h kütüphanesi
+- windows.h kütüphanesi
 
-Standart C Kütüphanesi (stdio.h)
+---
 
-Windows Konsol Ayarları (windows.h)
-
-Dosya İçeriği
+## DOSYA İÇERİĞİ
 
 Proje aşağıdaki dosyayı içermektedir:
 
 main.c → Programın kaynak kodu
 
-Programın Çalıştırılması
+---
+
+## PROGRAMIN ÇALIŞTIRILMASI
 
 Programı çalıştırmak için:
 
-C derleyicisi kurulu olmalıdır (örneğin Dev-C++, CodeBlocks veya GCC).
+1. Bilgisayarda bir C derleyicisi kurulu olmalıdır (Dev-C++, CodeBlocks veya GCC).
+2. main.c dosyası derlenir.
+3. Program çalıştırılır.
 
-Kaynak kodu derlenir.
+Program çalıştırıldığında ekrana karşılama mesajı yazdırılır.
 
-Program çalıştırılır.
+---
 
-Program çalıştırıldığında ekranda karşılama mesajı görüntülenecektir.
+## ÖDEV BİLGİSİ
 
-Ödev Bilgisi
-
-Bu çalışma İletişim ve Sunum Teknikleri dersi ödevi olarak hazırlanmıştır.
+Bu proje İletişim ve Sunum Teknikleri dersi ödevi olarak hazırlanmıştır.
 
 Eğitim amaçlı oluşturulmuştur.
